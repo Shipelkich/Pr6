@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота Обробка подій і форми</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Практична робота: Форми та Події</h1>
+
+        <section class="task-section" id="task1">
+            <h2>Завдання 1: Кольори фону</h2>
+            <p>Оберіть колір зі списку, щоб змінити фон сторінки:</p>
+            <select id="colorSelect">
+                <option value="#f4f7f6" selected>Стандартний</option>
+                <option value="#3498db">Синій</option>
+                <option value="#f1c40f">Жовтий</option>
+                <option value="#e74c3c">Червоний</option>
+            </select>
+        </section>
+
+        <section class="task-section" id="task2">
+            <h2>Завдання 2: Тестування логічного елемента «І» (AND)</h2>
+            <p>Чому дорівнює логічний вираз: <b>1 І 0 = ?</b></p>
+            <form id="logicForm">
+                <label><input type="radio" name="logicAnswer" value="1"> 1</label><br>
+                <label><input type="radio" name="logicAnswer" value="0"> 0</label><br>
+                <br>
+                <button type="button" id="btnLogicTest" class="action-btn">Наведи курсор для перевірки (НКК)</button>
+            </form>
+        </section>
+
+        <section class="task-section" id="task3">
+            <h2>Завдання 3: Тест для початкових класів</h2>
+            <p>Запитання: <b>Хто сказав гав?</b></p>
+            <form id="schoolForm">
+                <label><input type="radio" name="schoolAnswer" value="cat"> Кіт</label><br>
+                <label><input type="radio" name="schoolAnswer" value="dog"> Собака</label><br>
+                <label><input type="radio" name="schoolAnswer" value="cow"> Корова</label><br>
+                <br>
+                <button type="button" id="btnSchoolTest" class="action-btn">Перевірити рішення</button>
+            </form>
+        </section>
+
+        <section class="task-section" id="task4">
+            <h2>Завдання 4: Форма реєстрації</h2>
+            <form id="regForm">
+                <div class="form-group">
+                    <label>ПІБ:</label>
+                    <input type="text" placeholder="Наприклад: Нікіта Глушко" required>
+                </div>
+                <div class="form-group">
+                    <label>Логін:</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Пароль:</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="action-btn">Зареєструватися</button>
+                <button type="reset">Очистити</button>
+            </form>
+        </section>
+
+        <section class="task-section" id="task5">
+            <h2>Завдання 5: Обчислення суми двох чисел</h2>
+            <form id="sumForm">
+                <div class="form-group">
+                    <label>Число 1:</label>
+                    <input type="number" id="num1" required>
+                </div>
+                <div class="form-group">
+                    <label>Число 2:</label>
+                    <input type="number" id="num2" required>
+                </div>
+                <div class="form-group">
+                    <label>Результат:</label>
+                    <input type="text" id="sumResult" readonly>
+                </div>
+                <button type="button" id="btnCalcSum" class="action-btn">Обчислити суму</button>
+            </form>
+        </section>
+
+        <section class="task-section" id="task6">
+            <h2>Завдання 6: Поштова форма (mailto)</h2>
+            <form action="mailto:example@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label>Ваше ім'я:</label>
+                    <input type="text" name="Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Повідомлення:</label>
+                    <textarea name="Message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="action-btn">Відправити E-mail</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

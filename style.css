@@ -1,0 +1,94 @@
+/* Базові налаштування */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.4s ease; /* Плавна зміна кольору фону */
+}
+
+/* Контейнер для всього контенту */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 18px;
+    border-left: 4px solid #3498db;
+    padding-left: 10px;
+}
+
+/* Секції */
+.task-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #bdc3c7;
+}
+
+.task-section:last-child {
+    border-bottom: none;
+}
+
+/* Форми та поля вводу */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input[type="text"], 
+input[type="password"], 
+input[type="number"], 
+textarea, 
+select {
+    padding: 8px;
+    width: calc(100% - 140px);
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Кнопки */
+button {
+    background-color: #95a5a6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #7f8c8d;
+}
+
+.action-btn {
+    background-color: #2980b9;
+    font-weight: bold;
+}
+
+.action-btn:hover {
+    background-color: #2471a3;
+}
